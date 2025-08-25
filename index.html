@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thankyou</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen bg-gray-50 relative">
+    
+    <!-- Header -->
+    <!-- Made header responsive with mobile-first approach -->
+    <header class="bg-gradient-to-r from-yellow-400 via-blue-600 to-red-600 py-4 md:py-6 px-4 md:px-6 shadow-lg relative z-20">
+        <nav class="flex flex-col sm:flex-row justify-between items-center max-w-6xl mx-auto gap-4 sm:gap-0">
+            <div class="cursor-pointer hover:scale-105 transition-transform px-2 py-1 md:px-4 md:py-2 rounded-lg w-12 md:w-16" id="home-link">
+                <img src="img/home.svg" alt="home button" class="w-full h-auto">
+            </div>
+            <!-- Made navigation responsive with mobile menu layout -->
+            <div class="flex flex-wrap justify-center items-center gap-2 sm:gap-4 md:gap-8">
+                <button class="nav-button text-white cursor-pointer hover:scale-105 transition-transform px-2 py-1 md:px-4 md:py-2 rounded-lg font-medium text-sm md:text-base" onclick="showPage('about')">
+                    Acerca de
+                </button>
+                <button class="nav-button text-white cursor-pointer hover:scale-105 transition-transform px-2 py-1 md:px-4 md:py-2 rounded-lg font-medium text-sm md:text-base" onclick="showPage('contact')">
+                    Contacto
+                </button>
+                <button class="nav-button text-white cursor-pointer hover:scale-105 transition-transform px-2 py-1 md:px-4 md:py-2 rounded-lg font-medium text-sm md:text-base" onclick="showPage('thankyou')">
+                    Agradecimientos
+                </button>
+                <button class="nav-button cursor-pointer hover:scale-105 transition-transform px-2 py-1 md:px-4 md:py-2 rounded-lg w-10 md:w-14" onclick="">
+                    <a href="https://www.instagram.com/via_utn_2025?igsh=NXhnaDkyc211eW12" target="_blank" rel="noopener noreferrer">
+                        <img src="img/instagram.svg" alt="instagram logo" class="w-full h-auto">
+                    </a>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenedor principal con doodles de fondo -->
+    <div class="main-content content-container">
+        <!-- doodles-->
+        <div class="doodle-background">
+            
+            <!-- Doodles Colombianos -->
+            
+            <!-- Granos de café -->
+            <div class="absolute top-20 left-4 md:left-16 doodle float-animation">
+                <svg width="20" height="28" md:width="24" md:height="32" viewBox="0 0 24 32" class="fill-yellow-600">
+                    <ellipse cx="12" cy="16" rx="8" ry="12"/>
+                    <path d="M12 8 Q16 16 12 24 Q8 16 12 8" class="fill-yellow-500"/>
+                </svg>
+            </div>
+            
+            <div class="absolute top-96 left-8 md:left-32 doodle float-animation" style="animation-delay: -2s;">
+                <svg width="16" height="24" md:width="20" md:height="28" viewBox="0 0 20 28" class="fill-yellow-700">
+                    <ellipse cx="10" cy="14" rx="7" ry="10"/>
+                    <path d="M10 6 Q13 14 10 22 Q7 14 10 6" class="fill-yellow-600"/>
+                </svg>
+            </div>
+            
+            <!-- Sombrero vueltiao -->
+            <div class="absolute top-32 right-6 md:right-24 doodle">
+                <svg width="40" height="20" md:width="60" md:height="30" viewBox="0 0 60 30" class="fill-yellow-600">
+                    <ellipse cx="30" cy="25" rx="28" ry="5"/>
+                    <path d="M15 20 Q30 5 45 20 Q30 15 15 20" class="fill-yellow-500"/>
+                    <path d="M20 18 L40 18 M22 16 L38 16 M24 14 L36 14" stroke="yellow-400" stroke-width="1" fill="none"/>
+                </svg>
+            </div>
+            
+            <!-- Maracas -->
+            <div class="absolute bottom-40 left-4 md:left-20 doodle spin-slow">
+                <svg width="30" height="60" md:width="40" md:height="80" viewBox="0 0 40 80" class="fill-red-600">
+                    <circle cx="20" cy="15" r="12"/>
+                    <rect x="18" y="25" width="4" height="40" class="fill-yellow-600"/>
+                    <circle cx="20" cy="15" r="8" class="fill-red-500"/>
+                    <circle cx="16" cy="12" r="2" class="fill-yellow-500"/>
+                    <circle cx="24" cy="18" r="1.5" class="fill-yellow-500"/>
+                    <circle cx="20" cy="20" r="1" class="fill-yellow-500"/>
+                </svg>
+            </div>
+            
+            <!-- Orquídea -->
+            <div class="absolute top-64 left-40 md:left-80 doodle float-animation" style="animation-delay: -4s;">
+                <svg width="30" height="40" md:width="40" md:height="50" viewBox="0 0 40 50" class="fill-pink-400">
+                    <path d="M20 10 Q10 15 15 25 Q20 20 25 25 Q30 15 20 10"/>
+                    <path d="M20 25 Q15 30 20 35 Q25 30 20 25"/>
+                    <path d="M20 35 Q18 40 20 45" stroke="green-500" stroke-width="2" fill="none"/>
+                    <circle cx="20" cy="20" r="3" class="fill-pink-300"/>
+                </svg>
+            </div>
+            
+            <!-- Doodles Surcoreanos -->
+            
+            <!-- Flor de cerezo -->
+            <div class="absolute top-16 right-10 md:right-40 doodle float-animation" style="animation-delay: -1s;">
+                <svg width="25" height="25" md:width="35" md:height="35" viewBox="0 0 35 35" class="fill-pink-400">
+                    <g transform="translate(17.5,17.5)">
+                        <path d="M0,-8 Q-3,-12 -8,-8 Q-12,-3 -8,0 Q-3,3 0,0 Q3,-3 0,-8" transform="rotate(0)"/>
+                        <path d="M0,-8 Q-3,-12 -8,-8 Q-12,-3 -8,0 Q-3,3 0,0 Q3,-3 0,-8" transform="rotate(72)"/>
+                        <path d="M0,-8 Q-3,-12 -8,-8 Q-12,-3 -8,0 Q-3,3 0,0 Q3,-3 0,-8" transform="rotate(144)"/>
+                        <path d="M0,-8 Q-3,-12 -8,-8 Q-12,-3 -8,0 Q-3,3 0,0 Q3,-3 0,-8" transform="rotate(216)"/>
+                        <path d="M0,-8 Q-3,-12 -8,-8 Q-12,-3 -8,0 Q-3,3 0,0 Q3,-3 0,-8" transform="rotate(288)"/>
+                        <circle r="3" class="fill-pink-300"/>
+                    </g>
+                </svg>
+            </div>
+            
+            <div class="absolute bottom-32 right-4 md:right-16 doodle float-animation" style="animation-delay: -3s;">
+                <svg width="20" height="20" md:width="30" md:height="30" viewBox="0 0 30 30" class="fill-pink-500">
+                    <g transform="translate(15,15)">
+                        <path d="M0,-6 Q-2,-9 -6,-6 Q-9,-2 -6,0 Q-2,2 0,0 Q2,-2 0,-6" transform="rotate(0)"/>
+                        <path d="M0,-6 Q-2,-9 -6,-6 Q-9,-2 -6,0 Q-2,2 0,0 Q2,-2 0,-6" transform="rotate(72)"/>
+                        <path d="M0,-6 Q-2,-9 -6,-6 Q-9,-2 -6,0 Q-2,2 0,0 Q2,-2 0,-6" transform="rotate(144)"/>
+                        <path d="M0,-6 Q-2,-9 -6,-6 Q-9,-2 -6,0 Q-2,2 0,0 Q2,-2 0,-6" transform="rotate(216)"/>
+                        <path d="M0,-6 Q-2,-9 -6,-6 Q-9,-2 -6,0 Q-2,2 0,0 Q2,-2 0,-6" transform="rotate(288)"/>
+                        <circle r="2" class="fill-pink-400"/>
+                    </g>
+                </svg>
+            </div>
+            
+            <!-- Hanbok -->
+            <div class="absolute top-80 right-8 md:right-32 doodle">
+                <svg width="35" height="50" md:width="50" md:height="70" viewBox="0 0 50 70" class="fill-purple-400">
+                    <path d="M10 35 Q25 30 40 35 L38 65 Q25 70 12 65 Z" class="fill-purple-500"/>
+                    <path d="M15 20 Q25 15 35 20 L33 40 Q25 35 17 40 Z" class="fill-purple-400"/>
+                    <rect x="22" y="18" width="6" height="8" class="fill-purple-300"/>
+                    <ellipse cx="12" cy="25" rx="4" ry="8" class="fill-purple-400"/>
+                    <ellipse cx="38" cy="25" rx="4" ry="8" class="fill-purple-400"/>
+                </svg>
+            </div>
+            
+            <!-- Yin Yang -->
+            <div class="absolute bottom-20 left-20 md:left-96 doodle spin-slow">
+                <svg width="30" height="30" md:width="40" md:height="40" viewBox="0 0 40 40" class="fill-gray-800">
+                    <circle cx="20" cy="20" r="18" class="fill-gray-900"/>
+                    <path d="M20 2 A18 18 0 0 1 20 38 A9 9 0 0 1 20 20 A9 9 0 0 0 20 2" class="fill-white"/>
+                    <circle cx="20" cy="11" r="3" class="fill-gray-900"/>
+                    <circle cx="20" cy="29" r="3" class="fill-white"/>
+                </svg>
+            </div>
+            
+            <!-- Pagoda -->
+            <div class="absolute top-48 left-16 md:left-64 doodle">
+                <svg width="35" height="45" md:width="45" md:height="60" viewBox="0 0 45 60" class="fill-red-600">
+                    <rect x="20" y="45" width="5" height="15" class="fill-red-700"/>
+                    <path d="M5 45 L40 45 L35 40 L10 40 Z" class="fill-red-700"/>
+                    <path d="M8 35 L37 35 L33 30 L12 30 Z" class="fill-red-600"/>
+                    <path d="M10 25 L35 25 L31 20 L14 20 Z" class="fill-red-700"/>
+                    <path d="M12 15 L33 15 L29 10 L16 10 Z" class="fill-red-600"/>
+                    <path d="M15 5 L30 5 L27 2 L18 2 Z" class="fill-red-700"/>
+                </svg>
+            </div>
+            
+            <!-- Elementos adicionales dispersos -->
+            <div class="absolute top-12 left-20 md:left-96 doodle">
+                <div class="w-2 h-3 bg-yellow-600 rounded-full transform rotate-12"></div>
+            </div>
+            
+            <div class="absolute bottom-16 left-16 md:left-64 doodle">
+                <div class="w-2 h-3 bg-yellow-700 rounded-full transform -rotate-45"></div>
+            </div>
+            
+            <div class="absolute top-72 right-20 md:right-80 doodle">
+                <div class="w-2 h-3 bg-yellow-600 rounded-full transform rotate-90"></div>
+            </div>
+            
+            <div class="absolute top-40 left-12 md:left-48 doodle float-animation" style="animation-delay: -5s;">
+                <div class="w-3 h-6 bg-pink-400 rounded-full transform rotate-45 opacity-50"></div>
+            </div>
+            
+            <div class="absolute bottom-48 right-12 md:right-48 doodle float-animation" style="animation-delay: -1.5s;">
+                <div class="w-2 h-4 bg-pink-500 rounded-full transform -rotate-30 opacity-50"></div>
+            </div>
+            
+            <div class="absolute top-56 left-6 md:left-24 doodle">
+                <svg width="20" height="20" md:width="30" md:height="30" viewBox="0 0 30 30" class="fill-blue-600">
+                    <polygon points="15,2 25,12 20,25 10,25 5,12"/>
+                    <polygon points="15,8 20,15 15,20 10,15" class="fill-blue-500"/>
+                </svg>
+            </div>
+            
+            <div class="absolute bottom-64 right-16 md:right-64 doodle">
+                <svg width="20" height="20" md:width="25" md:height="25" viewBox="0 0 25 25" class="fill-gray-600">
+                    <rect x="5" y="5" width="15" height="15" rx="3"/>
+                    <circle cx="12.5" cy="12.5" r="4" class="fill-gray-500"/>
+                    <circle cx="12.5" cy="12.5" r="2" class="fill-gray-600"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="content-overlay">
+
+            <!-- Welcome Page -->
+            <div id="welcome" class="page active">
+                <!-- Made welcome page fully responsive with mobile-first approach -->
+                <main class="max-w-6xl mx-auto py-10 md:py-20 px-4 md:px-6">
+                    <div class="text-center mb-10 md:mb-20">
+                        <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold gradient-text mb-6 md:mb-12 hover:scale-105 transition-transform cursor-default">
+                            Bienvenidos
+                        </h1>
+                        <p class="text-base md:text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed px-4">
+                            Un puente cultural entre Colombia y Corea del Sur, compartiendo conocimiento, 
+                            arte y tradiciones de ambas naciones.
+                        </p>
+                    </div>
+
+                    <!-- Made creator profiles responsive with grid layout -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 lg:gap-20 mb-10 md:mb-20 justify-items-center">
+                        <!-- Camilo Suárez -->
+                        <div class="text-center group">
+                            <div class="creator-image mx-auto mb-4 md:mb-8">
+                                <img src="img/camilo.jpeg" alt="imagen de camilo" class="rounded-full object-cover w-full h-full">
+                            </div>
+                            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-2 md:mb-3 group-hover:text-yellow-600 transition-colors">Camilo Suárez</h2>
+                            <p class="text-lg md:text-xl text-gray-600">Software Developer</p>
+                        </div>
+
+                        <!-- Silvia Galindo -->
+                        <div class="text-center group">
+                            <div class="creator-image mx-auto mb-4 md:mb-8">
+                                <img src="img/silvia.jpeg" alt="imagen de silvia" class="rounded-full object-cover w-full h-full">
+                            </div>
+                            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-2 md:mb-3 group-hover:text-blue-600 transition-colors">Silvia Galindo</h2>
+                            <p class="text-lg md:text-xl text-gray-600">Traductora</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Made Korean volunteers section responsive with grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 lg:gap-12 mb-10 md:mb-20 justify-items-center">
+                        <!-- Bona -->
+                        <div class="text-center group">
+                            <div class="creator-image mx-auto mb-4 md:mb-8">
+                                <img src="img/bona.jpeg" alt="imagen de bona" class="rounded-full object-cover w-full h-full">
+                            </div>
+                            <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-800 mb-2 md:mb-3 group-hover:text-yellow-600 transition-colors">Bona</h2>
+                            <p class="text-base md:text-lg lg:text-xl text-gray-600">Yeji Kim</p>
+                        </div>
+
+                        <!-- Miguel -->
+                        <div class="text-center group">
+                            <div class="creator-image mx-auto mb-4 md:mb-8">
+                                <img src="img/miguel.jpeg" alt="imagen de miguel" class="rounded-full object-cover w-full h-full">
+                            </div>
+                            <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-800 mb-2 md:mb-3 group-hover:text-blue-600 transition-colors">Miguel</h2>
+                            <p class="text-base md:text-lg lg:text-xl text-gray-600">Seokhyeon</p>
+                        </div>
+
+                        <!-- juan -->
+                        <div class="text-center group">
+                            <div class="creator-image mx-auto mb-4 md:mb-8">
+                                <img src="img/juan.jpeg" alt="imagen de juan" class="rounded-full object-cover w-full h-full">
+                            </div>
+                            <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-800 mb-2 md:mb-3 group-hover:text-blue-600 transition-colors">Juan</h2>
+                            <p class="text-base md:text-lg lg:text-xl text-gray-600">Jeonghyeon</p>
+                        </div>
+
+                        <!-- mason -->
+                        <div class="text-center group">
+                            <div class="creator-image mx-auto mb-4 md:mb-8">
+                                <img src="img/mason.jpeg" alt="imagen de juan" class="rounded-full object-cover w-full h-full">
+                            </div>
+                            <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-gray-800 mb-2 md:mb-3 group-hover:text-blue-600 transition-colors">Mason</h2>
+                            <p class="text-base md:text-lg lg:text-xl text-gray-600">Hyunil Ji</p>
+                        </div>
+                    </div>
+
+                    <!-- Made action buttons responsive -->
+                    <div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6 md:gap-10">
+                        <button onclick="showPage('about')" class="glass-effect hover:bg-blue-600 text-blue-600 hover:text-white px-8 md:px-16 py-3 md:py-5 rounded-full text-lg md:text-xl font-medium transition-all duration-300 hover:scale-105 hover:shadow-xl">
+                            Descubrir Más
+                        </button>
+                        <button onclick="showPage('contact')" class="glass-effect hover:bg-red-600 text-red-600 hover:text-white px-8 md:px-16 py-3 md:py-5 rounded-full text-lg md:text-xl font-medium transition-all duration-300 hover:scale-105 hover:shadow-xl">
+                            Conectar
+                        </button>
+                    </div>
+                </main>
+            </div>
+
+            <!-- About Page -->
+            <div id="about" class="page">
+                <!-- Made about page responsive -->
+                <main class="max-w-5xl mx-auto py-10 md:py-20 px-4 md:px-6">
+                    <div class="text-center mb-8 md:mb-16">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold gradient-text mb-6 md:mb-12">Intercambio Cultural</h1>
+                        
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 text-left">
+                            <div class="glass-effect p-6 md:p-8 rounded-2xl">
+                                <div class="creator-image mx-auto mb-6 md:mb-8">
+                                    <img src="img/colombia_flag.svg" alt="bandera de colombia" class="w-32 h-32 md:w-40 md:h-40 object-cover rounded-full">
+                                </div>
+                                <div class="text-base md:text-lg text-gray-700 leading-relaxed space-y-4">
+                                    <p>
+                                        Muchas gracias al grupo de voluntarios de surcoreanos Via UTN 2025 que han trabajado arduamente para promover el intercambio tanto intelectual como cultural entre Colombia y Corea del Sur.
+                                    </p>
+                                    <p>
+                                        Esta página web es producto de los conocimientos adquiridos en el curso de Sitios web y ciberseguridad y el de Introducción al uso de IA, así como de la colaboración entre estudiantes de diferentes culturas con un mismo fin.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="glass-effect p-6 md:p-8 rounded-2xl">
+                                <div class="creator-image mx-auto mb-6 md:mb-8 bg-[#FFFFFF]" >
+                                    <img src="img/surcorea_flag.svg" alt="bandera de corea del sur" class="rounded-full object-cover w-full h-full">
+                                </div>
+                                <div class="text-base md:text-lg text-gray-700 leading-relaxed space-y-4">
+                                    <p>
+                                        콜롬비아와 한국 간의 지적, 문화적 교류 증진을 위해 열심히 노력해주신 Via UTN 2025 한국인 자원봉사자 그룹에게 진심으로 감사드립니다.
+                                    </p>
+                                    <p>
+                                        이 웹사이트는 웹사이트 및 사이버보안 과정과 AI 활용 입문 과정에서 습득한 지식과 같은 목표를 가진 서로 다른 문화권 학생들 간의 협력의 결과물입니다.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+
+            <!-- Contact Page -->
+            <div id="contact" class="page">
+                <!-- Made contact page responsive -->
+                <main class="max-w-3xl mx-auto py-10 md:py-20 px-4 md:px-6">
+                    <div class="text-center mb-8 md:mb-16">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold gradient-text mb-6 md:mb-12">Contáctanos</h1>
+                        <p class="text-lg md:text-xl text-gray-600">¡Nos encantaría conocer tu opinión y colaborar contigo!</p>
+                    </div>
+
+                    <form class="glass-effect p-6 md:p-10 rounded-2xl space-y-6 md:space-y-8">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                            <div>
+                                <label class="block text-lg md:text-xl text-gray-800 mb-2 md:mb-3 font-medium">Nombre</label>
+                                <input type="text" class="w-full px-4 md:px-5 py-3 md:py-4 border-2 border-gray-200 rounded-xl text-base md:text-lg focus:outline-none focus:border-blue-500 transition-colors" placeholder="Pepito Perez">
+                            </div>
+
+                            <div>
+                                <label class="block text-lg md:text-xl text-gray-800 mb-2 md:mb-3 font-medium">Email</label>
+                                <input type="email" class="w-full px-4 md:px-5 py-3 md:py-4 border-2 border-gray-200 rounded-xl text-base md:text-lg focus:outline-none focus:border-blue-500 transition-colors" placeholder="pepito@perez.com">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-lg md:text-xl text-gray-800 mb-2 md:mb-3 font-medium">Asunto</label>
+                            <input type="text" class="w-full px-4 md:px-5 py-3 md:py-4 border-2 border-gray-200 rounded-xl text-base md:text-lg focus:outline-none focus:border-blue-500 transition-colors"
+                            placeholder="lorem ipsum">
+                        </div>
+
+                        <div>
+                            <label class="block text-lg md:text-xl text-gray-800 mb-2 md:mb-3 font-medium">Mensaje</label>
+                            <textarea rows="6" class="w-full px-4 md:px-5 py-3 md:py-4 border-2 border-gray-200 rounded-xl text-base md:text-lg focus:outline-none focus:border-blue-500 transition-colors resize-none" placeholder="Escribe tu mensaje aquí..."></textarea>
+                        </div>
+
+                        <div class="text-center pt-4 md:pt-6">
+                            <button type="button" onclick="showPage('thankyou')" class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 md:px-12 py-3 md:py-4 rounded-full text-lg md:text-xl font-medium transition-all duration-300 hover:scale-105 hover:shadow-xl w-full sm:w-auto">
+                                Enviar Mensaje
+                            </button>
+                        </div>
+                    </form>
+                </main>
+            </div>
+
+            <!-- Thank You Page -->
+            <div id="thankyou" class="page">
+                <!-- Made thank you page responsive -->
+                <main class="max-w-4xl mx-auto py-16 md:py-32 px-4 md:px-6 text-center">
+                    <div class="glass-effect p-8 md:p-16 rounded-2xl">
+                        <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold gradient-text mb-4 md:mb-8">¡감사합니다!</h1>
+                        <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-700 mb-4 md:mb-6">¡Gracias!</h2>
+                        <p class="text-lg md:text-xl lg:text-2xl text-gray-600 mb-8 md:mb-12 leading-relaxed">
+                            Gracias a todos los involucrados en esta inolvidable experiencia. 
+                            <br class="hidden sm:block">
+                            이 잊을 수 없는 경험에 참여해주신 모든 분들께 감사드립니다.
+                        </p>
+
+                        <p class="text-lg md:text-xl lg:text-2xl text-gray-600 mb-8 md:mb-12 leading-relaxed">
+                            No te olvides de seguir a <strong>@via_utn_2025</strong> en Instagram.
+                        </p>
+                        <button onclick="showPage('welcome')" class="bg-gradient-to-r from-yellow-400 via-red-500 to-blue-600 hover:scale-105 text-white px-8 md:px-12 py-3 md:py-5 rounded-full text-lg md:text-xl font-medium transition-all duration-300 hover:shadow-xl w-full sm:w-auto">
+                            Volver al Inicio
+                        </button>
+                    </div>
+                </main>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="colombian-flag h-16 md:h-24 relative z-20 shadow-lg"></footer>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page with animation
+            setTimeout(() => {
+                document.getElementById(pageId).classList.add('active');
+            }, 100);
+        }
+
+        // Home link functionality
+        document.getElementById('home-link').addEventListener('click', function() {
+            showPage('welcome');
+        });
+
+        // Add hover effects to doodles
+        document.addEventListener('DOMContentLoaded', function() {
+            const doodles = document.querySelectorAll('.doodle');
+            
+            doodles.forEach(doodle => {
+                doodle.addEventListener('mouseenter', function() {
+                    this.style.opacity = '0.4';
+                    this.style.transform = 'scale(1.1)';
+                });
+                
+                doodle.addEventListener('mouseleave', function() {
+                    this.style.opacity = '0.15';
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
